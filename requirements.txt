@@ -1,0 +1,24 @@
+﻿# voice2text requirements (Windows, Python 3.11, CUDA 12.8)
+# Last verified: 2026-03-04
+# Rule: update this file whenever project dependencies or versions change.
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Core runtime
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+torchaudio==2.8.0+cu128
+
+# Attention acceleration
+# Community Windows wheel for: cp311 + torch2.8 + cu128
+flash-attn @ https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.7.4%2Bcu128torch2.8-cp311-cp311-win_amd64.whl
+einops==0.8.2
+
+# Qwen ASR toolkit
+qwen-asr==0.0.6
+
+# Audio processing used directly by this project
+numpy==2.4.2
+librosa==0.11.0
+sounddevice==0.5.5
+soundfile==0.13.1

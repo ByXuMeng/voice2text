@@ -1,0 +1,23 @@
+﻿# Local environment
+.venv/
+venv/
+
+# Model checkpoints (too large for regular GitHub repos)
+models/
+
+# Runtime/generated files
+runtime/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Local outputs
+live_transcript.txt
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
