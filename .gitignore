@@ -3,10 +3,10 @@
 venv/
 
 # Model checkpoints (too large for regular GitHub repos)
-models/
+models/*
+!models/.gitkeep
 
 # Runtime/generated files
-runtime/
 __pycache__/
 *.py[cod]
 *.pyo

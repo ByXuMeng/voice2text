@@ -1,0 +1,111 @@
+{
+  "saved_at": "2026-03-04T06:45:24",
+  "device_count": 15,
+  "devices": [
+    {
+      "index": 0,
+      "name": "Microsoft Sound Mapper - Input",
+      "hostapi": 0,
+      "max_input_channels": 2,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 1,
+      "name": "麦克风 (K3)",
+      "hostapi": 0,
+      "max_input_channels": 2,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 2,
+      "name": "麦克风 (Razer Barracuda X 2.4)",
+      "hostapi": 0,
+      "max_input_channels": 1,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 10,
+      "name": "主声音捕获驱动程序",
+      "hostapi": 1,
+      "max_input_channels": 2,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 11,
+      "name": "麦克风 (K3)",
+      "hostapi": 1,
+      "max_input_channels": 2,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 12,
+      "name": "麦克风 (Razer Barracuda X 2.4)",
+      "hostapi": 1,
+      "max_input_channels": 1,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 26,
+      "name": "麦克风 (K3)",
+      "hostapi": 2,
+      "max_input_channels": 2,
+      "default_samplerate": 48000.0
+    },
+    {
+      "index": 27,
+      "name": "麦克风 (Razer Barracuda X 2.4)",
+      "hostapi": 2,
+      "max_input_channels": 1,
+      "default_samplerate": 48000.0
+    },
+    {
+      "index": 28,
+      "name": "立体声混音 (Realtek HD Audio Stereo input)",
+      "hostapi": 3,
+      "max_input_channels": 2,
+      "default_samplerate": 48000.0
+    },
+    {
+      "index": 29,
+      "name": "线路输入 (Realtek HD Audio Line input)",
+      "hostapi": 3,
+      "max_input_channels": 2,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 30,
+      "name": "麦克风 (Realtek HD Audio Mic input)",
+      "hostapi": 3,
+      "max_input_channels": 2,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 35,
+      "name": "麦克风 (K3)",
+      "hostapi": 3,
+      "max_input_channels": 2,
+      "default_samplerate": 48000.0
+    },
+    {
+      "index": 37,
+      "name": "麦克风 (Razer Barracuda X 2.4)",
+      "hostapi": 3,
+      "max_input_channels": 1,
+      "default_samplerate": 48000.0
+    },
+    {
+      "index": 38,
+      "name": "Input (Steam Streaming Speakers Wave)",
+      "hostapi": 3,
+      "max_input_channels": 8,
+      "default_samplerate": 44100.0
+    },
+    {
+      "index": 40,
+      "name": "CABLE Output (VB-Audio Point)",
+      "hostapi": 3,
+      "max_input_channels": 8,
+      "default_samplerate": 44100.0
+    }
+  ]
+}
